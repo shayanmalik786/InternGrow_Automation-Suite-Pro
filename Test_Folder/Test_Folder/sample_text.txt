@@ -1,0 +1,15 @@
+
+Name: John Smith
+Email: johnsmith@gmail.com
+support@company.com
+
+Phone:
++92 300 1234567
+0312-9876543
+
+Website:
+https://python.org
+
+IP:
+192.168.1.10
+8.8.8.8
